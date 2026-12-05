@@ -5,7 +5,7 @@ Static website for Zeytun Renovations. Plain HTML/CSS/JS, no build step — host
 ## Editing
 
 - **Reference works:** open `index.html`, find the `projects` list near the bottom, and add/edit entries. Put photos in an `images/` folder and set `img: "images/your-photo.jpg"`.
-- **Contact details:** search `index.html` for `info@zeytunrenovations.com` and `(000) 000-0000` and replace them.
+- **Contact details:** search `index.html` for `info@zeytunrenovations.ca` and `(000) 000-0000` and replace them.
 
 ## Publishing
 
