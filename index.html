@@ -38,7 +38,7 @@ a{color:inherit}
 .nav{position:sticky;top:0;z-index:10;background:var(--brand);color:var(--cream);border-bottom:1px solid #4d5a3f}
 .nav .wrap{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px);flex-wrap:wrap}
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto;color:var(--cream)}
-.logo .mark{display:block;height:46px;width:auto}
+.logo .mark{display:block;height:52px;width:33px;flex:none}
 .wm{display:grid;justify-items:center;line-height:1}
 .wm b{font:600 25px "Cormorant Garamond",Georgia,serif;letter-spacing:.2em;margin-right:-.2em}
 .wm b span{color:var(--gold)}
@@ -54,7 +54,18 @@ a{color:inherit}
 </style>
 <header class="nav"><div class="wrap">
   <a class="logo" href="#top" aria-label="Zeytun Renovations home">
-    <img src="logo-branch.png" alt="" width="29" height="46" class="mark">
+    <svg class="mark" viewBox="0 0 60 96" aria-hidden="true">
+      <path d="M31 94 C30 70 29 44 31 10" stroke="#a9bb8a" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+      <g fill="#a9bb8a">
+        <path d="M31 30 C34 20 39 14 44 8 C43 17 38 25 31 30Z"/>
+        <path d="M30 44 C24 38 19 32 15 24 C23 27 28 34 30 44Z"/>
+        <path d="M31 50 C36 42 42 36 50 32 C47 41 40 47 31 50Z"/>
+        <path d="M30 64 C24 58 18 54 12 48 C21 49 27 55 30 64Z"/>
+        <path d="M31 70 C36 63 42 58 49 55 C46 63 39 68 31 70Z"/>
+        <path d="M30 22 C26 17 23 12 22 6 C27 10 30 15 30 22Z" fill="#c4d1a8"/>
+      </g>
+      <g fill="#d9bf6f"><ellipse cx="20" cy="9" rx="4.5" ry="6"/><ellipse cx="12" cy="48" rx="6.5" ry="7.5"/><ellipse cx="51" cy="31" rx="5.5" ry="7"/></g>
+    </svg>
     <span class="wm"><b>ZEY<span>T</span>UN</b><i><s></s></i><small>RENOVATIONS</small></span>
   </a>
   <nav aria-label="Main">
